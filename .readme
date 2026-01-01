@@ -1,0 +1,73 @@
+# GuesssBot
+
+GuesssBot is a simple, extensible chat bot for Discord (or other chat platforms) created by @Shresth-jha. It is intended as a friendly starting point for building guessing-game style interactions, commands, and small automated workflows.
+
+## Features
+- Lightweight command handler
+- Easy-to-add commands and events
+- Configurable prefix and environment-driven configuration
+- Example guessing game command to get you started
+
+## Requirements
+- Node.js 18+ (or the runtime used by this project)
+- npm or yarn
+- A bot token (for Discord) or equivalent credentials for your platform
+
+> Note: Replace runtime instructions below if this repository uses a different language (Python, Go, etc.).
+
+## Installation
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Shresth-jha/GuesssBot.git
+cd GuesssBot
+```
+
+2. Install dependencies (Node.js example):
+
+```bash
+npm install
+# or
+yarn install
+```
+
+3. Create a .env file (example):
+
+```env
+DISCORD_TOKEN=your_bot_token_here
+PREFIX=!
+# Add any other required environment variables or config keys here
+```
+
+4. Start the bot (Node.js example):
+
+```bash
+npm start
+# or
+node ./src/index.js
+```
+
+## Usage
+- Use the configured `PREFIX` followed by a command name (for example `!guess`), or follow the commands defined in the repository.
+- Customize or add commands in the commands/ directory (or wherever this repo keeps command modules).
+
+## Development
+- Create a new branch for your feature or bugfix: `git checkout -b feat/my-feature`
+- Follow the project's coding style and add tests where appropriate
+- Open a pull request with a clear description of your changes
+
+## Contributing
+Contributions are welcome! Please open an issue to discuss major changes before sending a pull request. Include clear commit messages and update the README or other docs as needed.
+
+## License
+Specify a license for the project (for example, MIT). If you are unsure, add a LICENSE file with your chosen license and update this section accordingly.
+
+## Contact
+- Author: @Shresth-jha
+- Repository: https://github.com/Shresth-jha/GuesssBot
+
+---
+
+If you want, I can:
+- Rename this file to `README.md` (recommended)
+- Customize the usage and installation sections to match the repo's actual language and entrypoint if you tell me the runtime or point me to the main executable file
